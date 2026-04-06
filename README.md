@@ -334,14 +334,14 @@ app/src/main/
 2. **Settings → Developer Options → enable USB Debugging**
 3. Connect phone via USB → tap **Allow** on the popup
 4. Select your phone from the device dropdown in Android Studio
-5. Click the green **Run ** button
+5. Click the green Run button
 
 #### Option B — Emulator
 1. In Android Studio → **Device Manager → Create Device**
 2. Select **Pixel 6** → download **API 34** system image → Finish
 3. Start the emulator
 4. To use your laptop webcam: click **...** on the emulator → **Camera** → set Back Camera to **Webcam0**
-5. Click **Run **
+5. Click Run 
 
 ---
 
